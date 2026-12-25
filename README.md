@@ -10,6 +10,8 @@ With no `ItemTemplate`, the app crashes on iOS, Android and Mac Catalyst:
 System.InvalidCastException: Unable to cast object of type 'Microsoft.Maui.Controls.Page' to type 'Microsoft.Maui.IContentView'.
 ```
 
+Issue: https://github.com/dotnet/maui/issues/42438
+
 `TabbedPage.CreateDefault` returns a `new Page()`, and the page handler needs an `IContentView`, which `Page` isn't.
 
 ## Run it
