@@ -17,7 +17,9 @@ System.InvalidCastException: Unable to cast object of type 'Microsoft.Maui.Contr
 With a .NET 11 SDK and the .NET MAUI workload:
 
 ```sh
-dotnet build -t:Run -f net11.0-ios          # or net11.0-android, net11.0-maccatalyst
+dotnet build -t:Run -f net11.0-android
+dotnet run -f net11.0-ios --device <simulator udid>
+dotnet run -f net11.0-maccatalyst
 ```
 
 This runs the `bug` case. CI and the scripts in `ci/` pick the other cases with the `REPRO_CASE` environment variable (iOS, Mac Catalyst) or the `case` intent extra (Android).
